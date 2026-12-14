@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Array index zero represents table row one and the final allowed index represents row ten thousand.",
+      "clause": "source-claim",
+      "conclusion": "The archived array has length ten thousand and each sequence value equals the array entry for the same position.",
+      "definitions": "The sum uses each distinct prime divisor once, and the next value is the least positive unused value passing the square test.",
+      "dependencies": "The definitions use Mathlib primality support, perfect squares and least elements. No external theorem is assumed.",
+      "hypotheses": "The starting value is one. At every stage the chosen value is positive, has not appeared, and forms an admissible sum with the current term.",
+      "nonvacuity": "The fixed leading terms start with one, thirteen and fifteen. The sums fourteen and twenty-eight both have prime-factor sum nine.",
+      "quantifiers": "All sequences obeying the greedy rule are compared at each of the ten thousand zero-based positions.",
+      "scope_and_credit": "The assertion compares only the published finite table. Robert Israel computed it for the OEIS and its data attribution and share-alike license are retained.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f3cfe61039f2c5e8ccbbc06156eb477036ae85fa86b971703048485d565a84bc",
+  "repository": "lean4human/L4H-20261214-062602-2C0A-GreedySquarePrimeFactorSequenceTenThousandTerms",
+  "reviewer_operation": "site-review-B6Mbia387wT9qE7P8xfxXL3e-HoYgjnDVnlb00fU4Bs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The exact line-seven table is represented by the full decoded Lean array. The frozen proposition fixes the length and requires agreement at every position with a sequence satisfying the same least-unused rule and starting value as the edition.",
+  "source_digest": "a76fff6a28dc250359d9164106c2426dc94320b6785d37d7e456b3e80398e7f8",
+  "target_id": "proposition"
+}

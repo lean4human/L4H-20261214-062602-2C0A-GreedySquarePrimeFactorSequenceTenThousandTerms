@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "20a7dab6414fcf1d8583597a091a4bfec33bcf746736e15d8df400259336eb18",
-      "source": {
-        "revision": "c8b8781a052a67f09748510aa89dae60fe4eeab8",
-        "path": "README.md",
-        "sha256": "a76fff6a28dc250359d9164106c2426dc94320b6785d37d7e456b3e80398e7f8",
-        "authors": [
-          "Robert Israel"
-        ],
-        "locator": "Robert Israel supplementary table, line 7",
-        "prior_credit": "Robert Israel’s supplementary table for OEIS A367949, linked in revision fourteen of the entry."
-      },
       "reading": {
         "en": {
           "statement": "The first ten thousand terms of the greedy sequence agree term by term with Robert Israel’s supplementary table.",
@@ -35,7 +23,43 @@
           "title": "平方素因子和贪心数列的前一万项",
           "value": "补充表把有限核对范围从七十项扩展到一万项。重放逐项核对候选是否合格以及是否为最小的未用值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first entry is one. The ten thousandth entry is nine thousand nine hundred ninety-six. The claim stops at the last published row.",
+        "correspondence": {
+          "conclusion": "The table has ten thousand entries, and its entry at every index equals the corresponding term.",
+          "correspondence": "The first entry is one. The ten thousandth entry is nine thousand nine hundred ninety-six. The claim stops at the last published row.",
+          "definitions": "The sequence starts at one. Each next term is the least unused positive integer for which the sum of the distinct prime factors of the sum of the two consecutive terms is a square. The source table starts at index one and Lean starts at index zero.",
+          "hypotheses": "The sequence follows the exact initial value and least-unused square prime-factor-sum rule.",
+          "reviewer": "site-review-B6Mbia387wT9qE7P8xfxXL3e-HoYgjnDVnlb00fU4Bs",
+          "scope": "Robert Israel supplementary table, line 7",
+          "source_statement": "Table of n, a(n) for n = 1..10000"
+        },
+        "dependencies": "Mathlib natural-number prime factors, finite sums, square predicate, and the least-element relation.",
+        "domains": "Natural numbers, with the index zero representing the first source term.",
+        "evidence": {
+          "audit_sha256": "293692d14c7cfec2d57ab9f778015906874c4ef0bcd1b40ed9663b85ba7c77d8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f3cfe61039f2c5e8ccbbc06156eb477036ae85fa86b971703048485d565a84bc"
+        },
+        "nonvacuity": "For any current term, fourteen times sufficiently high powers of two gives arbitrarily large pair sums whose distinct prime factors sum to nine.",
+        "preparer": "site-publication-c8b8781a052a67f09748510aa89dae60fe4eeab8",
+        "reviewer": "site-review-B6Mbia387wT9qE7P8xfxXL3e-HoYgjnDVnlb00fU4Bs",
+        "source_sha256": "a76fff6a28dc250359d9164106c2426dc94320b6785d37d7e456b3e80398e7f8",
+        "target_digest": "20a7dab6414fcf1d8583597a091a4bfec33bcf746736e15d8df400259336eb18"
+      },
+      "source": {
+        "authors": [
+          "Robert Israel"
+        ],
+        "locator": "Robert Israel supplementary table, line 7",
+        "path": "README.md",
+        "prior_credit": "Robert Israel’s supplementary table for OEIS A367949, linked in revision fourteen of the entry.",
+        "revision": "c8b8781a052a67f09748510aa89dae60fe4eeab8",
+        "sha256": "a76fff6a28dc250359d9164106c2426dc94320b6785d37d7e456b3e80398e7f8"
+      },
+      "state": "ready",
+      "target_digest": "20a7dab6414fcf1d8583597a091a4bfec33bcf746736e15d8df400259336eb18"
     }
   }
 }
