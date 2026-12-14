@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-062602-2C0A-GreedySquarePrimeFactorSequenceTenThousandTerms",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "20a7dab6414fcf1d8583597a091a4bfec33bcf746736e15d8df400259336eb18",
+      "source": {
+        "revision": "c8b8781a052a67f09748510aa89dae60fe4eeab8",
+        "path": "README.md",
+        "sha256": "a76fff6a28dc250359d9164106c2426dc94320b6785d37d7e456b3e80398e7f8",
+        "authors": [
+          "Robert Israel"
+        ],
+        "locator": "Robert Israel supplementary table, line 7",
+        "prior_credit": "Robert Israel’s supplementary table for OEIS A367949, linked in revision fourteen of the entry."
+      },
+      "reading": {
+        "en": {
+          "statement": "The first ten thousand terms of the greedy sequence agree term by term with Robert Israel’s supplementary table.",
+          "title": "The first ten thousand terms of the greedy square prime-factor sequence",
+          "value": "The supplementary table extends the finite verification from seventy to ten thousand positions. Replay checks both admissibility and the least unused choice at each step."
+        },
+        "zh": {
+          "statement": "该贪心数列的前一万项与罗伯特·伊斯雷尔的补充表逐项相同。",
+          "title": "平方素因子和贪心数列的前一万项",
+          "value": "补充表把有限核对范围从七十项扩展到一万项。重放逐项核对候选是否合格以及是否为最小的未用值。"
+        }
+      }
+    }
+  }
 }
