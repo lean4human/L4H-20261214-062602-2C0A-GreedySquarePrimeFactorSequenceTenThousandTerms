@@ -1,5 +1,4 @@
 import FrozenParse
-import Std.Data.String.ToNat
 
 theorem repr_digits (n : ℕ) {c : Char} (hc : c ∈ (Nat.repr n).toList) :
     c.isDigit = true := by
